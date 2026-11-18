@@ -57,6 +57,6 @@
     <linkfile dest="build_tegu.sh" src="google/tegu/build_tegu.sh" />
     <linkfile dest="build_stallion.sh" src="google/stallion/build_stallion.sh" />
   </project>
-  <remote name="powersense" fetch="file:///home/sky/evo/out-kernel/google/gs-6.1/.repo/projects" />
-  <project path="private/google-modules" name="private/google-modules.git" remote="powersense" revision="refs/heads/powersense" />
+  <remote name="powersense" fetch="file:///home/sky/evo/out-kernel/google/gs-6.1/.repo/project-objects" />
+  <project path="private/google-modules" name="LineageOS/android_kernel_google_gs-6.1_google-modules.git" remote="powersense" revision="refs/heads/powersense" />
 </manifest>
