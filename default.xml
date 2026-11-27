@@ -4,6 +4,7 @@
            fetch="https://github.com"
            review="review.lineageos.org" />
 
+    <remote name="github-fork" fetch="https://github.com" />
   <remote  name="aosp"
            fetch="https://android.googlesource.com"
            review="android-review.googlesource.com"
@@ -57,6 +58,5 @@
     <linkfile dest="build_tegu.sh" src="google/tegu/build_tegu.sh" />
     <linkfile dest="build_stallion.sh" src="google/stallion/build_stallion.sh" />
   </project>
-  <remote name="powersense" fetch="file:///home/sky/evo" />
-  <project path="private/google-modules" name="powersense-modules" remote="powersense" revision="refs/heads/lineage-24.0-powersense" />
+  <project path="private/google-modules" name="FoxWind-coder/android_kernel_google_gs-6.1_google-modules" remote="github-fork" revision="refs/heads/powersense" />
 </manifest>
