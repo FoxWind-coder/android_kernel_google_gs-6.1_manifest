@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <remote name="github-fork" fetch="https://github.com" />
+
   <remote  name="github"
-           fetch="https://github.com"
+           fetch=".."
            review="review.lineageos.org" />
 
-    <remote name="github-fork" fetch="https://github.com" />
   <remote  name="aosp"
            fetch="https://android.googlesource.com"
            review="android-review.googlesource.com"
@@ -17,7 +18,7 @@
 
   <project path="build/bazel_common_rules" name="platform/build/bazel_common_rules" remote="aosp" />
   <project path="build/kernel" name="kernel/build" remote="aosp" />
-  <project path="common/gki" name="kernel/common" remote="aosp" revision="refs/tags/android14-6.1-2026-03_r25">
+  <project path="common/gki" name="kernel/common" remote="aosp" revision="refs/tags/android14-6.1-2026-03_r26">
     <linkfile dest="common/build.config.constants" src="build.config.constants" />
     <linkfile dest="common/modules.bzl" src="modules.bzl" />
     <linkfile dest=".clang-format" src=".clang-format" />
@@ -59,4 +60,5 @@
     <linkfile dest="build_stallion.sh" src="google/stallion/build_stallion.sh" />
   </project>
   <project path="private/google-modules" name="FoxWind-coder/android_kernel_google_gs-6.1_google-modules" remote="github-fork" revision="refs/heads/powersense" />
+  <project path="private/google-modules" name="LineageOS/android_kernel_google_gs-6.1_google-modules" />
 </manifest>
