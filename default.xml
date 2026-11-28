@@ -60,5 +60,4 @@
     <linkfile dest="build_stallion.sh" src="google/stallion/build_stallion.sh" />
   </project>
   <project path="private/google-modules" name="FoxWind-coder/android_kernel_google_gs-6.1_google-modules" remote="github-fork" revision="refs/heads/powersense" />
-  <project path="private/google-modules" name="LineageOS/android_kernel_google_gs-6.1_google-modules" />
 </manifest>
